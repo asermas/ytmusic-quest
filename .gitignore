@@ -1,0 +1,8 @@
+tools/
+input/
+out/
+*.apk
+*.apks
+*.xapk
+*.keystore
+*.rvp
